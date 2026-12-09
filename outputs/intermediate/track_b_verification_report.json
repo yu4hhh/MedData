@@ -1,0 +1,179 @@
+{
+  "mode": "track_b_self_test",
+  "landmarks": [
+    {
+      "landmark_day": 0,
+      "checks": {
+        "cohort_alignment": {
+          "pass": true,
+          "at_risk_stays": 5000
+        },
+        "ultrasound_anti_leakage": {
+          "pass": true,
+          "verified_stays": 5000
+        },
+        "column_prefix_contract": {
+          "pass": true,
+          "total_feature_cols": 75,
+          "by_prefix": {
+            "dx_": 34,
+            "us_": 41
+          }
+        },
+        "numeric_sanity": {
+          "pass": true,
+          "inf_count": 0
+        }
+      },
+      "shape": [
+        5000,
+        77
+      ]
+    },
+    {
+      "landmark_day": 1,
+      "checks": {
+        "cohort_alignment": {
+          "pass": true,
+          "at_risk_stays": 4913
+        },
+        "ultrasound_anti_leakage": {
+          "pass": true,
+          "verified_stays": 4913
+        },
+        "column_prefix_contract": {
+          "pass": true,
+          "total_feature_cols": 75,
+          "by_prefix": {
+            "dx_": 34,
+            "us_": 41
+          }
+        },
+        "numeric_sanity": {
+          "pass": true,
+          "inf_count": 0
+        }
+      },
+      "shape": [
+        4913,
+        77
+      ]
+    },
+    {
+      "landmark_day": 2,
+      "checks": {
+        "cohort_alignment": {
+          "pass": true,
+          "at_risk_stays": 4667
+        },
+        "ultrasound_anti_leakage": {
+          "pass": true,
+          "verified_stays": 4667
+        },
+        "column_prefix_contract": {
+          "pass": true,
+          "total_feature_cols": 75,
+          "by_prefix": {
+            "dx_": 34,
+            "us_": 41
+          }
+        },
+        "numeric_sanity": {
+          "pass": true,
+          "inf_count": 0
+        }
+      },
+      "shape": [
+        4667,
+        77
+      ]
+    },
+    {
+      "landmark_day": 3,
+      "checks": {
+        "cohort_alignment": {
+          "pass": true,
+          "at_risk_stays": 4100
+        },
+        "ultrasound_anti_leakage": {
+          "pass": true,
+          "verified_stays": 4100
+        },
+        "column_prefix_contract": {
+          "pass": true,
+          "total_feature_cols": 75,
+          "by_prefix": {
+            "dx_": 34,
+            "us_": 41
+          }
+        },
+        "numeric_sanity": {
+          "pass": true,
+          "inf_count": 0
+        }
+      },
+      "shape": [
+        4100,
+        77
+      ]
+    },
+    {
+      "landmark_day": 4,
+      "checks": {
+        "cohort_alignment": {
+          "pass": true,
+          "at_risk_stays": 3249
+        },
+        "ultrasound_anti_leakage": {
+          "pass": true,
+          "verified_stays": 3249
+        },
+        "column_prefix_contract": {
+          "pass": true,
+          "total_feature_cols": 75,
+          "by_prefix": {
+            "dx_": 34,
+            "us_": 41
+          }
+        },
+        "numeric_sanity": {
+          "pass": true,
+          "inf_count": 0
+        }
+      },
+      "shape": [
+        3249,
+        77
+      ]
+    },
+    {
+      "landmark_day": 5,
+      "checks": {
+        "cohort_alignment": {
+          "pass": true,
+          "at_risk_stays": 2416
+        },
+        "ultrasound_anti_leakage": {
+          "pass": true,
+          "verified_stays": 2416
+        },
+        "column_prefix_contract": {
+          "pass": true,
+          "total_feature_cols": 75,
+          "by_prefix": {
+            "dx_": 34,
+            "us_": 41
+          }
+        },
+        "numeric_sanity": {
+          "pass": true,
+          "inf_count": 0
+        }
+      },
+      "shape": [
+        2416,
+        77
+      ]
+    }
+  ]
+}

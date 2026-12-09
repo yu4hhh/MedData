@@ -1,0 +1,99 @@
+{
+  "diagnosis_audit": {
+    "total_rows": 5000,
+    "extracted_dx_feature_count": 34,
+    "chief_complaint_unparsed_rows": 0,
+    "admission_dx_unparsed_rows": 0,
+    "parse_coverage_pct": 100.0,
+    "cc_unreported_rows": 86,
+    "stays_with_subday_hours_symptom": 618,
+    "liver_dysfunction_provisional_pct": 56.14,
+    "manual_audit_csv": "/Users/hys/VibeProject/课程相关/医疗大数据期末pj/outputs/intermediate/qc_manual_audit_diagnosis_100.csv"
+  },
+  "ultrasound_audit": {
+    "total_reports": 6605,
+    "unique_stays_with_us": 4193,
+    "neck_reports": 2812,
+    "abdomen_reports": 3793,
+    "report_unparsed_rows": 0,
+    "parse_coverage_pct": 100.0,
+    "long_lt_short_violations": 0,
+    "measured_dim_reports": 2327,
+    "ln_long_mm_range": [
+      6.0,
+      56.8
+    ],
+    "ln_short_mm_range": [
+      1.6,
+      24.4
+    ],
+    "manual_audit_csv": "/Users/hys/VibeProject/课程相关/医疗大数据期末pj/outputs/intermediate/qc_manual_audit_ultrasound_100.csv"
+  },
+  "landmark_dynamic_summary": [
+    {
+      "landmark_day": 0,
+      "at_risk_stays": 5000,
+      "sepsis_7d_events": 98,
+      "sepsis_7d_rate_pct": 1.96,
+      "us_any_done_pct": 11.38,
+      "us_neck_done_pct": 4.94,
+      "us_abd_done_pct": 6.72,
+      "us_splenomegaly_ever_among_reported_pct": 82.55
+    },
+    {
+      "landmark_day": 1,
+      "at_risk_stays": 4913,
+      "sepsis_7d_events": 70,
+      "sepsis_7d_rate_pct": 1.425,
+      "us_any_done_pct": 54.59,
+      "us_neck_done_pct": 28.21,
+      "us_abd_done_pct": 37.27,
+      "us_splenomegaly_ever_among_reported_pct": 81.18
+    },
+    {
+      "landmark_day": 2,
+      "at_risk_stays": 4667,
+      "sepsis_7d_events": 45,
+      "sepsis_7d_rate_pct": 0.964,
+      "us_any_done_pct": 77.95,
+      "us_neck_done_pct": 46.8,
+      "us_abd_done_pct": 58.67,
+      "us_splenomegaly_ever_among_reported_pct": 80.05
+    },
+    {
+      "landmark_day": 3,
+      "at_risk_stays": 4100,
+      "sepsis_7d_events": 26,
+      "sepsis_7d_rate_pct": 0.634,
+      "us_any_done_pct": 82.76,
+      "us_neck_done_pct": 50.2,
+      "us_abd_done_pct": 65.59,
+      "us_splenomegaly_ever_among_reported_pct": 80.13
+    },
+    {
+      "landmark_day": 4,
+      "at_risk_stays": 3249,
+      "sepsis_7d_events": 19,
+      "sepsis_7d_rate_pct": 0.585,
+      "us_any_done_pct": 86.8,
+      "us_neck_done_pct": 53.92,
+      "us_abd_done_pct": 71.56,
+      "us_splenomegaly_ever_among_reported_pct": 80.11
+    },
+    {
+      "landmark_day": 5,
+      "at_risk_stays": 2416,
+      "sepsis_7d_events": 12,
+      "sepsis_7d_rate_pct": 0.497,
+      "us_any_done_pct": 89.9,
+      "us_neck_done_pct": 57.82,
+      "us_abd_done_pct": 77.32,
+      "us_splenomegaly_ever_among_reported_pct": 80.0
+    }
+  ],
+  "generated_figures": [
+    "/Users/hys/VibeProject/课程相关/医疗大数据期末pj/outputs/figures_tables/fig_text_symptom_prevalence.png",
+    "/Users/hys/VibeProject/课程相关/医疗大数据期末pj/outputs/figures_tables/fig_us_temporal_coverage.png",
+    "/Users/hys/VibeProject/课程相关/医疗大数据期末pj/outputs/figures_tables/fig_us_findings_summary.png"
+  ]
+}
